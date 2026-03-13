@@ -1,2 +1,2 @@
-Мир Fallout: Texas:
+Мир Fallout: Texas
 -------------------
