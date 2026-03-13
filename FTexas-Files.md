@@ -1,6 +1,6 @@
 Файлы и документы по Fallout: Texas
 
-1. Листы персонажа:
+>^1. Листы персонажа:
  > [1.0. Загрузить все;](https://github.com/user-attachments/files/25973706/default.docx)
 
  > 1.1. Основной лист;
