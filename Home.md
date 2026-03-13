@@ -1,4 +1,4 @@
 Добро пожаловать в Кастодийский Имперский Архив! 
 
 Игры и миры:
-1. [Fallout: Texas](url/Fallout: Texas)
+1. [Fallout: Texas](./wiki/Fallout:-Texas)
